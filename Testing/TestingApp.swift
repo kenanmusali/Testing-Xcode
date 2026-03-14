@@ -1,17 +1,13 @@
-//
-//  TestingApp.swift
-//  Testing
-//
-//  Created by Kenan Musali on 09.03.26.
-//
-
 import SwiftUI
 
 @main
 struct TestingApp: App {
+    @StateObject private var appState = AppState()
+    
     var body: some Scene {
         WindowGroup {
             ContentView()
+                .environmentObject(appState)
         }
     }
 }
