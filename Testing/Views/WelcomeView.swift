@@ -22,11 +22,9 @@ struct WelcomeView: View {
                     Text("Recent Conversions")
                         .font(.headline)
                     
-                    // Fixed: Use Array() to convert the SubSequence to Array
                     ForEach(Array(appState.conversionHistory.prefix(3))) { record in
                         HStack {
                             Image(systemName: "clock")
-                            // Fixed: Access the first element of the arrays
                             Text("\((record.inputFiles.first ?? "Unknown")) → \((record.outputFiles.first ?? "Unknown"))")
                                 .font(.subheadline)
                                 .lineLimit(1)

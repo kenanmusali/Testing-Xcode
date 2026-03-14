@@ -161,4 +161,3 @@ enum ConverterType: String, CaseIterable, Identifiable {
     }
 }
 
-// REMOVED: ConversionRecord struct from here - it's now only in AppState.swift

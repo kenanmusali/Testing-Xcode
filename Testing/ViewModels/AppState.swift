@@ -17,7 +17,6 @@ class AppState: ObservableObject {
         loadHistory()
         loadSettings()
         
-        // Auto-save settings when changed
         $settings
             .debounce(for: .seconds(0.5), scheduler: RunLoop.main)
             .sink { [weak self] _ in
